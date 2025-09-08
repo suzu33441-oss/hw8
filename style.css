@@ -1,0 +1,18 @@
+.yellow {
+    color: rgb(255, 228, 78);
+}
+#greycol {
+    color: #888888;
+}
+div div p {
+    color: rgb(220, 20, 20);
+}
+.text-box > h3 {
+    color: rgb(255, 89, 122);
+}
+.text-box > div + h3 {
+    color: inherit;
+}
+.text-box > div + h3 + p {
+    color: chartreuse;
+}
